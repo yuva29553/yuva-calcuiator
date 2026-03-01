@@ -1,0 +1,9 @@
+{
+  "appId": "com.retrocalc.calculator",
+  "appName": "Casio Calculator",
+  "webDir": "dist",
+  "server": {
+    "url": "https://35e9cab0-b48c-4291-bad1-377702a749e1.lovableproject.com?forceHideBadge=true",
+    "cleartext": true
+  }
+}
